@@ -3,107 +3,107 @@
   "incidents": [],
   "tools": {
     "shopify": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "vtex": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "salesforce": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "adobe-experience-manager": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "zendesk": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "snowflake": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "github": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "google-cloud": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "paypal": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "true-loyal": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "stibo": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
-      "nonGreenPolls": 0,
-      "pendingStart": null
+      "trackingSince": "2026-12-08T03:00:21.282Z",
+      "nonGreenPolls": 1,
+      "pendingStart": "2026-12-08T03:00:21.282Z"
     },
     "tiktok-business-api": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "bazaarvoice": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
-      "nonGreenPolls": 0,
-      "pendingStart": null
+      "trackingSince": "2026-12-08T03:00:21.282Z",
+      "nonGreenPolls": 1,
+      "pendingStart": "2026-12-08T03:00:21.282Z"
     },
     "powerreviews": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "ariba": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "mediafly": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "sigma": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "domo": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "stripe": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     },
     "tungsten-europe": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 1,
-      "pendingStart": "2026-12-07T13:16:43.618Z"
+      "pendingStart": "2026-12-08T03:00:21.282Z"
     },
     "taulia": {
-      "trackingSince": "2026-12-07T13:16:43.618Z",
+      "trackingSince": "2026-12-08T03:00:21.282Z",
       "nonGreenPolls": 0,
       "pendingStart": null
     }
