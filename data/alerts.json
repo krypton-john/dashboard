@@ -12,6 +12,12 @@
       "sentAt": "2026-12-10T15:44:18.982Z",
       "toolId": "salesforce",
       "eventType": "future_maintenance"
+    },
+    {
+      "fingerprint": "salesforce|future_maintenance|2027-01-09T04:00:00.000Z",
+      "sentAt": "2026-12-22T07:03:02.240Z",
+      "toolId": "salesforce",
+      "eventType": "future_maintenance"
     }
   ]
 }
